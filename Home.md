@@ -7,4 +7,4 @@ ESP32 + Raspberry pi + MQTT + Nore-red
 * distancia
 * luminosidad
 * mensajes
-* pantalla
+* [Pantalla](https://github.com/tecnoloxiajorge/ESP32-mqtt.wiki.git)
