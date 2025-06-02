@@ -1,6 +1,6 @@
 # Conectividad
 java
-´´´
+```java
 void conectarWiFi() {
   WiFi.begin(ssid, password);
   Serial.print("Conectando a WiFi: ");
