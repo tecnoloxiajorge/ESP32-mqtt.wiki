@@ -9,3 +9,4 @@ void luminosidad() {
   // Publicamos el porcentaje de luminosidad
   client.publish(TOPIC_LDR, String(porcentaje).c_str(), true);
 }
+´´´
