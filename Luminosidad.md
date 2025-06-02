@@ -1,5 +1,5 @@
 # luminosidad (LDR en %)
-´´´java
+```java
 void luminosidad() {
   int lectura = analogRead(LDR_PIN); // Valor entre 0 y 4095 (ESP32)
   
@@ -9,3 +9,4 @@ void luminosidad() {
   // Publicamos el porcentaje de luminosidad
   client.publish(TOPIC_LDR, String(porcentaje).c_str(), true);
 }
+´´´
