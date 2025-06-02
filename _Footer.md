@@ -1,1 +1,0 @@
-volver al [programa principal](https://github.com/tecnoloxiajorge/ESP32-mqtt.wiki.git)
